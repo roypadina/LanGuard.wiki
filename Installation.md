@@ -1,6 +1,19 @@
 # Installation
 
-> Requires **macOS 14+**.
+> Requires **macOS 14+ (Sonoma)**.
+
+## Homebrew (recommended)
+
+```bash
+brew install --cask roypadina/tap/languard
+```
+
+LanGuard is **ad-hoc signed (not notarized)**, so on first launch macOS blocks it. Either
+**right-click `/Applications/LanGuard.app` → Open** (then Open again), or clear quarantine once:
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/LanGuard.app"
+```
 
 ## Build from source
 
@@ -8,26 +21,24 @@
 git clone https://github.com/roypadina/LanGuard.git
 cd LanGuard
 xcodebuild -workspace LanGuard.xcworkspace -scheme LanGuard -configuration Release build
+cp -R ~/Library/Developer/Xcode/DerivedData/LanGuard-*/Build/Products/Release/LanGuard.app /Applications/
+open /Applications/LanGuard.app
 ```
 
-Then copy the built `LanGuard.app` (under `DerivedData/.../Build/Products/Release/`) into
-`/Applications` and launch it. The app lives in the menu bar — no Dock icon.
+The app lives in the menu bar — no Dock icon.
 
 On first launch:
 - Click **Allow** on the notification prompt if you want toggle banners.
 - LanGuard registers itself as a **login item** (re-registers automatically if you later move
   the app; prompts you if macOS needs approval).
 
-## Homebrew (planned)
-
-```bash
-brew install --cask roypadina/tap/languard   # not live yet
-```
-
-This needs a notarized release + a Homebrew tap. Tracking it on the
-[Roadmap](https://github.com/roypadina/LanGuard#roadmap).
-
 ## Uninstall
 
-Quit from the menu, drag `LanGuard.app` to the Trash, and remove the login item under
-**System Settings → General → Login Items** if present.
+```bash
+brew uninstall --cask languard      # if installed via Homebrew
+# or drag /Applications/LanGuard.app to the Trash
+
+defaults delete com.roy.languard     # forget all settings (optional)
+```
+
+Also remove it under **System Settings → General → Login Items** if still listed.

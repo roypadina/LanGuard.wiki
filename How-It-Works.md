@@ -35,7 +35,7 @@ target is a thin SwiftUI `MenuBarExtra` shell.
 | Component | Role |
 |---|---|
 | `NetworkMonitor` | SCDynamicStore link/IP callbacks + wake notification; per-interface link reads |
-| `WiFiController` | CoreWLAN `setPower` / `powerOn` (no sudo, no shell) |
+| `WiFiController` | CoreWLAN `setPower` / `powerOn` (no sudo) |
 | `ToggleEngine` | Edge state machine; dependencies injected → unit-tested |
 | `InterfaceCatalog` | Enumerate + classify Ethernet/Wi-Fi; flag virtual adapters |
 | `AppSettings` | UserDefaults; opt-out physical / opt-in virtual |
@@ -46,4 +46,7 @@ target is a thin SwiftUI `MenuBarExtra` shell.
 ## Why no admin rights?
 
 Wi-Fi power is set via **CoreWLAN** (`CWInterface.setPower`) and link state read via
-**SystemConfiguration** — both work for the logged-in user without `sudo` or shell scripts.
+**SystemConfiguration** — both work for the logged-in user without `sudo`, an admin prompt, or
+a privileged helper. It never calls `networksetup`. The only external tools it runs are
+read-only `ifconfig` (a link-state fallback) and a one-time `launchctl` to remove the legacy
+LaunchAgent — neither elevated.
