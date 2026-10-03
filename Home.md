@@ -15,3 +15,9 @@ wake-aware, per-interface, no admin rights.
 - Source & issues: https://github.com/roypadina/LanGuard
 - Contributing: [CONTRIBUTING.md](https://github.com/roypadina/LanGuard/blob/main/CONTRIBUTING.md)
 - License: MIT
+
+## Support
+
+If LanGuard keeps your Wi-Fi and wired connection from fighting each other, you can support its development — it's optional and always appreciated.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/roypadina)
