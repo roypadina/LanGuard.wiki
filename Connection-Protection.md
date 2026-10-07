@@ -31,6 +31,8 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
   router changed, a VPN/exit node took over routing, or the router stops answering through it. It
   works even if LanGuard crashes or hangs.
 - After an unhealthy teardown the network is paused for 30 minutes.
+- Quitting LanGuard keeps protection (a quit/update doesn't cut connections); the guardian guards it and
+  the next launch takes over. While LanGuard is quit, an unplug makes the guardian remove it within seconds.
 
 ## Panic — restore normal networking
 1. Menu › **⚠︎ Restore normal networking (panic)** (top item). Re-enable later from the menu.
