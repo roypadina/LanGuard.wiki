@@ -1,0 +1,52 @@
+# Connection Protection (optional, since 1.1.0)
+
+**Problem:** a TCP connection is tied to the IP address it was opened from. Unplugging the LAN (or
+pulling a dock) removes that address, so every connection opened over the LAN dies — long downloads,
+SSH, streaming API responses (e.g. AI coding agents). Changing which interface macOS prefers doesn't
+help: already-open connections stay on the old address.
+
+**What LanGuard does:** traffic uses a **stable address** (a free address at the top of your subnet)
+that LanGuard moves between LAN and Wi-Fi. Connections keep their address, so they survive the switch.
+Your normal DHCP addresses, DNS and VPN routes are never touched.
+
+## Turn it on
+1. Settings › **Protection** › **Install helper…** (one admin password). This installs a root helper,
+   a guardian LaunchDaemon and a sudo rule for that helper only.
+2. Switch on **Protect connections**.
+3. It activates on networks where LAN and Wi-Fi are both connected to the same router (learned
+   automatically the first time both are up, e.g. on your first **Switch to Wi-Fi**), or tick
+   **Protect this network**.
+
+## Using it
+- **Before unplugging:** menu › **Switch to Wi-Fi** or the global shortcut (default ⌃⌥⌘L, recordable in
+  Settings › Switching). A progress window shows each step; when **Safe to unplug LAN** appears, unplug.
+- **Unplugged without warning:** LanGuard moves the address to Wi-Fi within about a second.
+- **Plugging back in:** LanGuard waits until the LAN reaches the internet, moves the address to the LAN,
+  then turns Wi-Fi off.
+
+## Safety
+- Everything it changes is one extra address + two routes (`0.0.0.0/1`, `128.0.0.0/1`); nothing is
+  persistent — a reboot clears it.
+- A root **guardian** checks every ~3 s and removes everything if the address isn't on a live link, the
+  router changed, a VPN/exit node took over routing, or the router stops answering through it. It
+  works even if LanGuard crashes or hangs.
+- After an unhealthy teardown the network is paused for 30 minutes.
+
+## Panic — restore normal networking
+1. Menu › **⚠︎ Restore normal networking (panic)** (top item). Re-enable later from the menu.
+2. A script (e.g. for Raycast) that runs `sudo -n /Library/PrivilegedHelperTools/languard-net panic`.
+3. Terminal, even without LanGuard or its helper: run `sudo -s`, then paste:
+   ```sh
+   for n in 0.0.0.0/1 128.0.0.0/1; do i=$(route -n get -net $n 2>/dev/null | awk '$1=="interface:"{print $2}'); case $i in en[0-9]*) route -q -n delete -net $n;; esac; done; for i in $(ifconfig -l | tr ' ' '\n' | grep -E '^en[0-9]+$'); do p=$(ipconfig getifaddr $i); ifconfig $i | awk '/inet .* netmask 0xffffffff/{print $2}' | while read a; do [ "$a" != "$p" ] && ifconfig $i inet $a -alias; done; done; rm -f /var/run/languard-net.state; touch /var/run/languard-net.panic
+   ```
+4. Reboot.
+
+## Limits
+- IPv4 only; DHCP on both LAN and Wi-Fi; LAN and Wi-Fi on the same router.
+- Not for full-tunnel VPNs ("send all traffic"). Split-tunnel VPNs and Tailscale work.
+- Pulling a whole dock removes its adapter: VPN clients bound to it (e.g. OpenVPN-based) may need a
+  manual reconnect; some routers with hardware NAT acceleration may stall connections that were
+  mid-transfer during an *unannounced* pull — use **Switch to Wi-Fi** first.
+- Some USB/dock adapters don't report a cable pulled from the dock itself; pull the dock or use the
+  shortcut.
+- Uninstall: Settings › Protection › **Uninstall helper…**.

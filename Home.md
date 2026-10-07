@@ -1,13 +1,15 @@
 # LanGuard Wiki
 
 🛡️ **LanGuard** turns Wi-Fi **off when a wired LAN link is up** and back **on when you unplug** —
-wake-aware, per-interface, no admin rights.
+wake-aware, per-interface. Optional **connection protection** keeps running connections alive when you
+switch between LAN and Wi-Fi.
 
 ## Pages
 
 - **[Installation](Installation)** — Homebrew (`brew install --cask roypadina/tap/languard`) or build from source.
 - **[Configuration](Configuration)** — wired triggers, controlled Wi-Fi, virtual adapters, icon styles, notifications, login item.
 - **[How It Works](How-It-Works)** — the edge-based engine, wake handling, and architecture.
+- **[Connection Protection](Connection-Protection)** — survive unplugging: Switch to Wi-Fi, safety guardian, panic.
 - **[FAQ](FAQ)** — common questions and troubleshooting.
 
 ## Quick links

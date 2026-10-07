@@ -1,6 +1,6 @@
 # Configuration
 
-Open the menu-bar icon → **Settings…**.
+Open the menu-bar icon → **Settings…**. Tabs: General · Interfaces · Switching · Protection · About.
 
 ## Wired triggers
 
@@ -18,8 +18,17 @@ LanGuard to touch.
 
 ## Notifications
 
-Toggle **Show notifications when Wi-Fi toggles**. macOS will ask for notification permission
-on first launch — click **Allow** for banners to appear.
+Settings › Switching — each can be switched on or off:
+- **LAN connected:** "Wi-Fi off, traffic on LAN" banner
+- **LAN unplugged:** "Wi-Fi back on" banner
+- **Switch to Wi-Fi:** progress window (closes itself when ready) and "Safe to unplug LAN" popup
+
+macOS asks for notification permission on first launch — click **Allow** for banners to appear.
+
+## Switch to Wi-Fi shortcut
+
+Settings › Switching › **Shortcut**: click, then press any combination with ⌃, ⌥ or ⌘ (Esc cancels).
+Default ⌃⌥⌘L. It is global (works in every app). See [Connection Protection](Connection-Protection).
 
 ## Menu-bar icon
 

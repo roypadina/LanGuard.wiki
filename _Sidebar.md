@@ -6,6 +6,8 @@
 
 [How It Works](How-It-Works)
 
+[Connection Protection](Connection-Protection)
+
 [FAQ](FAQ)
 
 ---
