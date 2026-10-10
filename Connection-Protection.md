@@ -20,6 +20,8 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
 ## Using it
 - **Before unplugging:** menu › **Switch to Wi-Fi** or the global shortcut (default ⌃⌥⌘L, recordable in
   Settings › Switching). A progress window shows each step; when **Safe to unplug LAN** appears, unplug.
+- **Changed your mind:** press the shortcut again (or menu › **Back to LAN**) while still plugged in —
+  traffic moves back to the LAN, then Wi-Fi turns off.
 - **Unplugged without warning:** LanGuard moves the address to Wi-Fi within about a second.
 - **Plugging back in:** LanGuard waits until the LAN reaches the internet, moves the address to the LAN,
   then turns Wi-Fi off.
