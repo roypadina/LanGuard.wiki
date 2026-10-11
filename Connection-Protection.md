@@ -19,7 +19,8 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
 
 ## Using it
 - **Before unplugging:** menu › **Switch to Wi-Fi** or the global shortcut (default ⌃⌥⌘L, recordable in
-  Settings › Switching). A progress window shows each step; when **Safe to unplug LAN** appears, unplug.
+  Settings › Switching). A progress window shows each step; when **Safe to unplug LAN** appears, unplug. (It first checks the internet works over Wi-Fi with the
+  stable address; if not, traffic stays on the LAN and you see **Stayed on LAN**.)
 - **Changed your mind:** press the shortcut again (or menu › **Back to LAN**) while still plugged in —
   traffic moves back to the LAN, then Wi-Fi turns off.
 - **Unplugged without warning:** LanGuard moves the address to Wi-Fi within about a second.
@@ -30,7 +31,7 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
 - Everything it changes is one extra address + two routes (`0.0.0.0/1`, `128.0.0.0/1`); nothing is
   persistent — a reboot clears it.
 - A root **guardian** checks every ~3 s and removes everything if the address isn't on a live link, the
-  router changed, a VPN/exit node took over routing, or the router stops answering through it. It
+  router changed, a VPN/exit node took over routing, or the router or the internet stops answering through it. It
   works even if LanGuard crashes or hangs.
 - After an unhealthy teardown the network is paused for 30 minutes.
 - Quitting LanGuard keeps protection (a quit/update doesn't cut connections); the guardian guards it and
