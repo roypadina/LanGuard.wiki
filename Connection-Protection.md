@@ -28,7 +28,8 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
   then turns Wi-Fi off.
 
 ## Safety
-- Everything it changes is one extra address + two routes (`0.0.0.0/1`, `128.0.0.0/1`); nothing is
+- Everything it changes is one extra address + two routes (`0.0.0.0/1`, `128.0.0.0/1`), plus copies of
+  those routes limited to the other connection (so apps bound to it, e.g. Tailscale DNS, keep working); nothing is
   persistent — a reboot clears it.
 - A root **guardian** checks every ~3 s and removes everything if the address isn't on a live link, the
   router changed, a VPN/exit node took over routing, or the router or the internet stops answering through it. It
