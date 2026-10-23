@@ -1,6 +1,8 @@
 # Installation
 
-> Requires **macOS 14+ (Sonoma)**.
+## Requirements
+
+macOS 14 Sonoma or later · Apple Silicon and Intel (universal binary)
 
 ## Homebrew (recommended)
 
@@ -9,7 +11,7 @@ brew install --cask roypadina/tap/languard
 ```
 
 LanGuard is **ad-hoc signed (not notarized)**, so on first launch macOS blocks it. Either
-**right-click `/Applications/LanGuard.app` → Open** (then Open again), or clear quarantine once:
+open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** (right-click → Open no longer works on macOS 15+), or clear quarantine once:
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/LanGuard.app"

@@ -4,6 +4,8 @@
 wake-aware, per-interface. Optional **connection protection** keeps running connections alive when you
 switch between LAN and Wi-Fi.
 
+**Requirements:** macOS 14 Sonoma or later · Apple Silicon and Intel (universal binary).
+
 ## Pages
 
 - **[Installation](Installation)** — Homebrew (`brew install --cask roypadina/tap/languard`) or build from source.

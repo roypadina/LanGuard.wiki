@@ -43,10 +43,10 @@ target is a thin SwiftUI `MenuBarExtra` shell.
 | `Notifier` | UNUserNotificationCenter banners |
 | `MenuIcon` | `MenuState` + `MenuIconStyle` + the menu-bar label view |
 
-## Why no admin rights?
+## Why no admin rights (by default)?
 
 Wi-Fi power is set via **CoreWLAN** (`CWInterface.setPower`) and link state read via
 **SystemConfiguration** — both work for the logged-in user without `sudo`, an admin prompt, or
 a privileged helper. It never calls `networksetup`. The only external tools it runs are
 read-only `ifconfig` (a link-state fallback) and a one-time `launchctl` to remove the legacy
-LaunchAgent — neither elevated.
+LaunchAgent — neither elevated. The optional Connection Protection is the one exception: it installs a root helper (a shell script, so universal on Apple Silicon and Intel).

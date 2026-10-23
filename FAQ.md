@@ -19,7 +19,7 @@ LanGuard**, and make sure **Show notifications** is on in LanGuard's Settings.
 
 ### Does it need admin / sudo?
 
-No. Wi-Fi power uses CoreWLAN and link state uses SystemConfiguration — both run as your user.
+Not for the core feature: Wi-Fi power uses CoreWLAN and link state uses SystemConfiguration — both run as your user. Only the optional [Connection Protection](Connection-Protection) installs a root helper (one admin password).
 
 ### It didn't start at login after I moved the app
 
@@ -34,4 +34,4 @@ LanGuard makes **no network connections of its own** and requests no special pri
 
 ### Which macOS versions?
 
-macOS 14 (Sonoma) and later.
+macOS 14 (Sonoma) or later, on Apple Silicon and Intel (universal binary).
