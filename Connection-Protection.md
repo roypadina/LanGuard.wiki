@@ -40,8 +40,8 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
 
 ## Panic — restore normal networking
 1. Menu › **⚠︎ Restore normal networking (panic)** (top item). Re-enable later from the menu.
-2. A script (e.g. for Raycast) that runs `sudo -n /Library/PrivilegedHelperTools/languard-net panic`.
-3. Terminal, even without LanGuard or its helper: run `sudo -s`, then paste:
+2. Terminal, works even if LanGuard is hung (asks for your password): `sudo /Library/PrivilegedHelperTools/languard-net panic`. The repo also ships [`Scripts/languard-panic.sh`](https://github.com/roypadina/LanGuard/blob/main/Scripts/languard-panic.sh), which does this and falls back to the one-liner below; you can bind it in Raycast as an optional Script Command.
+3. Even without LanGuard or its helper: run `sudo -s`, then paste:
    ```sh
    for n in 0.0.0.0/1 128.0.0.0/1; do i=$(route -n get -net $n 2>/dev/null | awk '$1=="interface:"{print $2}'); case $i in en[0-9]*) route -q -n delete -net $n;; esac; done; for i in $(ifconfig -l | tr ' ' '\n' | grep -E '^en[0-9]+$'); do p=$(ipconfig getifaddr $i); ifconfig $i | awk '/inet .* netmask 0xffffffff/{print $2}' | while read a; do [ "$a" != "$p" ] && ifconfig $i inet $a -alias; done; done; rm -f /var/run/languard-net.state; touch /var/run/languard-net.panic
    ```
