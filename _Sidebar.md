@@ -10,6 +10,8 @@
 
 [FAQ](FAQ)
 
+[Feature requests and contributing](Feature-requests-and-contributing)
+
 ---
 [More Mac apps by Roy](https://apps.roypadina.synology.me/)
 

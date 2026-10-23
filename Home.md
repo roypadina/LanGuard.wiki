@@ -13,6 +13,7 @@ switch between LAN and Wi-Fi.
 - **[How It Works](How-It-Works)** — the edge-based engine, wake handling, and architecture.
 - **[Connection Protection](Connection-Protection)** — survive unplugging: Switch to Wi-Fi, safety guardian, panic.
 - **[FAQ](FAQ)** — common questions and troubleshooting.
+- **[Feature requests and contributing](Feature-requests-and-contributing)**: how to ask, supporters first, PR rules.
 
 ## Quick links
 
