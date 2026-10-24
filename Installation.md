@@ -10,7 +10,7 @@ macOS 14 Sonoma or later · Apple Silicon and Intel (universal binary)
 brew install --cask roypadina/tap/languard
 ```
 
-LanGuard is **ad-hoc signed (not notarized)**, so on first launch macOS blocks it. Either
+LanGuard releases are **self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway)**. On first launch macOS blocks it. Either
 open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** (right-click → Open no longer works on macOS 15+), or clear quarantine once:
 
 ```bash
