@@ -11,7 +11,8 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
 
 ## Turn it on
 1. Settings › **Protection** › **Install helper…** (one admin password). This installs a root helper,
-   a guardian LaunchDaemon and a sudo rule for that helper only.
+   a guardian LaunchDaemon and a sudo rule for that helper only. After an update that changes the
+   helper, the status reads "helper update needed": click **Update helper…** there (admin password once).
 2. Switch on **Protect connections**.
 3. It activates on networks where LAN and Wi-Fi are both connected to the same router (learned
    automatically the first time both are up, e.g. on your first **Switch to Wi-Fi**), or tick
