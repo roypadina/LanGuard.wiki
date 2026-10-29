@@ -27,12 +27,12 @@ cp -R ~/Library/Developer/Xcode/DerivedData/LanGuard-*/Build/Products/Release/La
 open /Applications/LanGuard.app
 ```
 
-The app lives in the menu bar — no Dock icon.
+The app lives in the menu bar — no Dock icon, except while Settings, About or Welcome is open.
 
 On first launch:
+- A **Welcome** window explains what LanGuard does and where the icon is (re-open it from Settings › About › **Welcome Guide…**).
 - Click **Allow** on the notification prompt if you want toggle banners.
-- LanGuard registers itself as a **login item** (re-registers automatically if you later move
-  the app; prompts you if macOS needs approval).
+- Turn on **Open at Login** in the Welcome window or Settings › General if you want it to start with your Mac (it is off until you do).
 
 ## Uninstall
 

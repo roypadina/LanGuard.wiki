@@ -1,6 +1,6 @@
 # Configuration
 
-Open the menu-bar icon → **Settings…**. Tabs: General · Interfaces · Switching · Protection · About.
+Open the menu-bar icon → **Settings…** (or press ⌘, while LanGuard is active; opening LanGuard again from Applications, Finder or Raycast also shows Settings). Toolbar tabs: General · Interfaces · Switching · Protection · About. Settings reopens on the last tab you used.
 
 ## Wired triggers
 
@@ -19,9 +19,9 @@ LanGuard to touch.
 ## Notifications
 
 Settings › Switching — each can be switched on or off:
-- **LAN connected:** "Wi-Fi off, traffic on LAN" banner
-- **LAN unplugged:** "Wi-Fi back on" banner
-- **Switch to Wi-Fi:** progress window (closes itself when ready) and "Safe to unplug LAN" popup
+- **Banner when Wi-Fi turns off** (LAN connected)
+- **Banner when Wi-Fi turns back on** (LAN unplugged)
+- **Progress window while switching** (closes itself when ready) and **“Safe to unplug” alert** for Switch to Wi-Fi
 
 macOS asks for notification permission on first launch — click **Allow** for banners to appear.
 
@@ -37,12 +37,19 @@ Pick how the indicator looks:
 - **Icon + label** — icon plus `LAN` / `Wi-Fi` / `Off`
 - **Label only** — text
 
-## Auto-toggle (master switch)
+## Auto-Toggle Wi-Fi (master switch)
 
-In the menu, **Auto-toggle Wi-Fi** disables all automatic action. While off, LanGuard never
+In the menu, **Auto-Toggle Wi-Fi** disables all automatic action. While off, LanGuard never
 changes Wi-Fi — the icon shows `Off`/`pause`.
 
-## Start at login
+## Open at Login
 
-Toggle in Settings. LanGuard uses `SMAppService`; it re-registers automatically if the app
-moves and prompts you if macOS requires approval (System Settings → General → Login Items).
+Off until you turn it on: the **Open at Login** switch is in the Welcome window and in Settings › General. A first launch never turns it on, and switching it off stays off. LanGuard uses `SMAppService`; once on, it re-registers silently if the app moves. If macOS needs your approval, Settings › General shows an **Allow in Login Items…** button (System Settings → General → Login Items).
+
+## Welcome window
+
+Shown on first launch (and once after updating to 1.2.0): why LanGuard exists, where the menu-bar icon is, what to do if it is hidden, and the Open at Login switch. Re-open it from Settings › About › **Welcome Guide…**.
+
+## Dock icon
+
+LanGuard is a menu-bar app with no Dock icon, except while Settings, About or the Welcome window is open: then it shows in the Dock and the menu bar so you can reach it.

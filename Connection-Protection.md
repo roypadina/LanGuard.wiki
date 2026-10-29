@@ -19,7 +19,7 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
    **Protect this network**.
 
 ## Using it
-- **Before unplugging:** menu › **Switch to Wi-Fi** or the global shortcut (default ⌃⌥⌘L, recordable in
+- **Before unplugging:** menu › **Switch to Wi-Fi (Safe Unplug)** or the global shortcut (default ⌃⌥⌘L, recordable in
   Settings › Switching). A progress window shows each step; when **Safe to unplug LAN** appears, unplug. (It first checks the internet works over Wi-Fi with the
   stable address; if not, traffic stays on the LAN and you see **Stayed on LAN**.)
 - **Changed your mind:** press the shortcut again (or menu › **Back to LAN**) while still plugged in —
@@ -40,7 +40,7 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
   the next launch takes over. While LanGuard is quit, an unplug makes the guardian remove it within seconds.
 
 ## Panic — restore normal networking
-1. Menu › **⚠︎ Restore normal networking (panic)** (top item). Re-enable later from the menu.
+1. Menu › **Restore Normal Networking (Panic)** (top item). If it fails, an alert shows the Terminal command, with a **Copy Command** button. Re-enable later from the menu (**Re-Enable Connection Protection**).
 2. Terminal, works even if LanGuard is hung (asks for your password): `sudo /Library/PrivilegedHelperTools/languard-net panic`. The repo also ships [`Scripts/languard-panic.sh`](https://github.com/roypadina/LanGuard/blob/main/Scripts/languard-panic.sh), which does this and falls back to the one-liner below; you can bind it in Raycast as an optional Script Command.
 3. Even without LanGuard or its helper: run `sudo -s`, then paste:
    ```sh

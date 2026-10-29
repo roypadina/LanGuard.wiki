@@ -39,7 +39,7 @@ target is a thin SwiftUI `MenuBarExtra` shell.
 | `ToggleEngine` | Edge state machine; dependencies injected → unit-tested |
 | `InterfaceCatalog` | Enumerate + classify Ethernet/Wi-Fi; flag virtual adapters |
 | `AppSettings` | UserDefaults; opt-out physical / opt-in virtual |
-| `LoginItem` | SMAppService login item (self-healing) |
+| `LoginItem` | SMAppService login item (opt-in, self-healing once on) |
 | `Notifier` | UNUserNotificationCenter banners |
 | `MenuIcon` | `MenuState` + `MenuIconStyle` + the menu-bar label view |
 
