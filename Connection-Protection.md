@@ -27,6 +27,10 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
 - **Unplugged without warning:** LanGuard moves the address to Wi-Fi within about a second.
 - **Plugging back in:** LanGuard waits until the LAN reaches the internet, moves the address to the LAN,
   then turns Wi-Fi off.
+- **Brief link drop** (a cable or dock blip, or Ethernet dropping during sleep): once the link is back,
+  LanGuard re-applies the address and its routes (a pause of about 2 s). Before 1.2.1 a blip could leave
+  apps that use Apple's networking stack timing out on hosts they were using at that moment, while
+  Terminal tools still worked; on older versions switch Connection Protection off and on to clear it.
 
 ## Safety
 - Everything it changes is one extra address + two routes (`0.0.0.0/1`, `128.0.0.0/1`), plus copies of
