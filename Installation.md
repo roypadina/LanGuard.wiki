@@ -17,6 +17,11 @@ open **System Settings → Privacy & Security**, scroll down and click **Open An
 xattr -dr com.apple.quarantine "/Applications/LanGuard.app"
 ```
 
+## Updating
+
+- In the app (1.3.0 and later): LanGuard checks once a day and asks before installing a new version; tick **Automatically download and install updates** in that prompt to skip the question. Check by hand with **Check for Updates…** in the About window or Settings → About. An update installed this way needs no `xattr` step.
+- Homebrew: `brew upgrade --cask languard`
+
 ## Build from source
 
 ```bash
