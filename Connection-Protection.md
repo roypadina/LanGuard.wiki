@@ -19,7 +19,7 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
    **Protect this network**.
 
 ## Using it
-- **Before unplugging:** menu › **Switch to Wi-Fi (Safe Unplug)** or the global shortcut (default ⌃⌥⌘L, recordable in
+- **Before unplugging:** menu › **Switch to Wi-Fi (Safe Unplug)** or the global shortcut (default ⌃⌥⇧⌘L, recordable in
   Settings › Switching). A progress window shows each step; when **Safe to unplug LAN** appears, unplug. (It first checks the internet works over Wi-Fi with the
   stable address; if not, traffic stays on the LAN and you see **Stayed on LAN**.)
 - **Changed your mind:** press the shortcut again (or menu › **Back to LAN**) while still plugged in —

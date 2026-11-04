@@ -28,7 +28,7 @@ macOS asks for notification permission on first launch — click **Allow** for b
 ## Switch to Wi-Fi shortcut
 
 Settings › Switching › **Shortcut**: click, then press any combination with ⌃, ⌥ or ⌘ (Esc cancels).
-Default ⌃⌥⌘L. It is global (works in every app). Pressed again while still plugged in, it goes back to LAN. See [Connection Protection](Connection-Protection).
+Default ⌃⌥⇧⌘L (⌃⌥⌘L before 1.3.1). It is global (works in every app). Pressed again while still plugged in, it goes back to LAN. See [Connection Protection](Connection-Protection).
 
 ## Menu-bar icon
 
