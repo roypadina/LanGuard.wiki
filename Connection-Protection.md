@@ -25,12 +25,26 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
 - **Changed your mind:** press the shortcut again (or menu › **Back to LAN**) while still plugged in —
   traffic moves back to the LAN, then Wi-Fi turns off.
 - **Unplugged without warning:** LanGuard moves the address to Wi-Fi within about a second.
-- **Plugging back in:** LanGuard waits until the LAN reaches the internet, moves the address to the LAN,
-  then turns Wi-Fi off.
+- **Plugging back in:** no shortcut needed. Once the LAN has an address, LanGuard moves the stable address
+  to it; once the LAN reaches the internet, Wi-Fi turns off.
 - **Brief link drop** (a cable or dock blip, or Ethernet dropping during sleep): once the link is back,
   LanGuard re-applies the address and its routes (a pause of about 2 s). Before 1.2.1 a blip could leave
   apps that use Apple's networking stack timing out on hosts they were using at that moment, while
   Terminal tools still worked; on older versions switch Connection Protection off and on to clear it.
+
+## Example: agents keep running through a meeting
+This is what the helper is for: AI coding agents (Claude Code, Codex) and other long-lived SSH or
+WebSocket sessions stay connected while the Mac moves between LAN and Wi-Fi.
+1. You work in the office, the Mac on a dock wired to the LAN, agents running in a few terminals.
+2. Time for a meeting: press the **Switch to Wi-Fi** shortcut. LanGuard turns Wi-Fi on, checks the
+   internet answers through it, moves traffic to Wi-Fi and shows **Safe to unplug LAN**.
+3. Unplug and walk to the meeting. The agents keep running: their connections still use the same address,
+   now on Wi-Fi.
+4. Back at your desk, plug the dock in. LanGuard moves traffic back to the LAN before it turns Wi-Fi off, so
+   the sessions don't drop.
+
+This needs the office LAN and Wi-Fi on the same router, and the same Wi-Fi network in the meeting room
+(see [Limits](#limits)).
 
 ## Safety
 - Everything it changes is one extra address + two routes (`0.0.0.0/1`, `128.0.0.0/1`), plus copies of
