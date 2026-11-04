@@ -33,7 +33,7 @@ Your normal DHCP addresses, DNS and VPN routes are never touched.
   Terminal tools still worked; on older versions switch Connection Protection off and on to clear it.
 
 ## Example: agents keep running through a meeting
-This is what the helper is for: AI coding agents (Claude Code, Codex) and other long-lived SSH or
+This is what Connection Protection is for: AI coding agents (Claude Code, Codex) and other long-lived SSH or
 WebSocket sessions stay connected while the Mac moves between LAN and Wi-Fi.
 1. You work in the office, the Mac on a dock wired to the LAN, agents running in a few terminals.
 2. Time for a meeting: press the **Switch to Wi-Fi** shortcut. LanGuard turns Wi-Fi on, checks the
