@@ -20,7 +20,7 @@ LanGuard to touch.
 
 Settings › Switching — each can be switched on or off:
 - **Banner when Wi-Fi turns off** (LAN connected)
-- **Banner when Wi-Fi turns back on** (LAN unplugged)
+- **Banner when Wi-Fi turns back on** (LAN unplugged; if macOS refuses to turn Wi-Fi on, the banner says so)
 - **Progress window while switching** (closes itself when ready) and **“Safe to unplug” alert** for Switch to Wi-Fi
 
 macOS asks for notification permission on first launch — click **Allow** for banners to appear.
