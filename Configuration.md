@@ -50,6 +50,10 @@ Off until you turn it on: the **Open at Login** switch is in the Welcome window 
 
 Shown on first launch (and once after updating to 1.2.0): why LanGuard exists, where the menu-bar icon is, what to do if it is hidden, and the Open at Login switch. Re-open it from Settings › About › **Welcome Guide…**.
 
+## LanGuard Guide and What's New
+
+The **LanGuard Guide**, a short tour, opens once after the Welcome window. Open it again from **LanGuard Guide** in the menu-bar menu, About or Settings › General; **Skip** closes it on any page. After an update with new features, a short **What's New** window shows them once. A launch at login opens nothing; the menu marks **What's New in LanGuard** as New instead. Turn it off in Settings › General › **Show What's New after updates**.
+
 ## Dock icon
 
 LanGuard is a menu-bar app with no Dock icon, except while Settings, About or the Welcome window is open: then it shows in the Dock and the menu bar so you can reach it.
