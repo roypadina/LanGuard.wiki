@@ -33,7 +33,7 @@ Open LanGuard again from Applications, Finder or Raycast: it opens Settings. The
 ### Why is the app not sandboxed?
 
 Toggling Wi-Fi power and managing the login item aren't possible under the App Sandbox.
-LanGuard makes **no network connections of its own** and requests no special privileges.
+LanGuard's only network connections are the daily update check, one anonymous usage report a day (switch it off in Settings › General › Usage Data) and a bug report or feature request when you send one; see the README, Privacy. It requests no special privileges.
 
 ### Which macOS versions?
 
