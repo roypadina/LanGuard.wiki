@@ -2,6 +2,8 @@
 
 Open the menu-bar icon → **Settings…** (or press ⌘, while LanGuard is active; opening LanGuard again from Applications, Finder or Raycast also shows Settings). Toolbar tabs: General · Interfaces · Switching · Protection · About. Settings reopens on the last tab you used.
 
+**Usage Data** (Settings › General, release builds only): one anonymous report a day, on by default; switch it off there. What it holds: README, Privacy.
+
 ## Wired triggers
 
 Every Ethernet-type interface is listed. **Physical adapters are on by default** (opt-out) —

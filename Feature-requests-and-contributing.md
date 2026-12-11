@@ -4,7 +4,7 @@ LanGuard is built by one person, in the evenings, and shaped by what people ask 
 
 ## From the app (quickest)
 
-Pick **Report a Bug…** or **Request a Feature…** in the LanGuard menu. Write it in the app and it becomes a public GitHub issue, no GitHub account needed. You choose whether to include the app and Mac details (versions, auto-toggle, link and Wi-Fi state, protection state) and, with debug logging on, the recent log (IP addresses, MAC addresses and your user name are hidden). Now and then, after a dock settles, a small card asks the same; **Don't Ask Again** stops it for good.
+Pick **Report a Bug…** or **Request a Feature…** in the LanGuard menu. Write it in the app and it becomes a public GitHub issue, no GitHub account needed. You choose whether to include the app and Mac details (versions, auto-toggle, link and Wi-Fi state, protection state) and, with debug logging on, the recent log (IPv4 addresses, MAC addresses and your user name are hidden). Now and then, after a dock settles, a small card asks the same; **Don't Ask Again** stops it for good.
 
 ## Request a feature on GitHub
 
