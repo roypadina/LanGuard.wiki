@@ -18,6 +18,14 @@ Wi-Fi turns **off** when *any* enabled wired interface has an active link.
 Every Wi-Fi interface is listed; all are controlled by default. Untick any you don't want
 LanGuard to touch.
 
+## Adapter names
+
+Settings › Interfaces shows the name each adapter has in System Settings › Network (from your current
+network Location), then the hardware name and interface id. To use your own name, click the **pencil** next
+to an adapter, or right-click it › **Rename…** (1.7.0 and later). LanGuard uses that name in this list and
+in the Wi-Fi off banner only; the name in System Settings › Network never changes. **Reset to macOS Name**
+brings the old name back.
+
 ## Notifications
 
 Settings › Switching — each can be switched on or off:
